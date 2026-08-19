@@ -2939,8 +2939,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         color: var(--white) !important;
         -webkit-text-fill-color: var(--white) !important;
         background: none !important;
-        display: inline !important;
         animation: none !important;
+      }
+      .hero-right-column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+      }
+      .hero-info-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px 28px;
+        position: relative;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+      }
+      .info-card-title {
+        font-family: var(--font-display);
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--white);
+        margin: 0 0 8px 0;
+        line-height: 1.3;
+      }
+      .info-card-sub {
+        font-size: 15px;
+        color: var(--text-muted);
+        margin: 0;
+        line-height: 1.4;
+      }
+      @media (max-width: 900px) {
+        .hero-right-column {
+          order: 1;
+          max-width: 480px;
+          margin: 0 auto;
+        }
+        .hero-right-column .hero-form-card {
+          order: 0 !important;
+          margin-bottom: 0 !important;
+        }
+        .hero-right-column .hero-info-card {
+          order: 1 !important;
+        }
       }
     </style>
       <link rel="canonical" href="https://tradepulse.academy/" />
@@ -3054,49 +3095,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
         </div>
 
-        <!-- HERO FORM -->
-        <div class="hero-form-card" id="hero-form">
-          <div class="form-title">Reserve Your Free 2-Day Workshop Seat</div>
-        
-          <form action="mail.php" method="POST" class="lead-form">
-            <div class="form-group">
-              <label>Full Name</label>
-              <input type="text" name="name" placeholder="Your name" required />
-            </div>
-            <div class="form-group">
-              <label>Phone Number</label>
-              <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required />
-            </div>
-            <div class="form-group">
-              <label>Your Background</label>
-              <select name="background" required>
-                <option value="" disabled selected>Select your background</option>
-                <option>Student / College</option>
-                <option>Working Professional / Job</option>
-                <option>Business Owner</option>
-                <option>Freelancer</option>
-                <option>Already trading (losing money)</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>Trading Experience</label>
-              <select name="experience">
-                <option>Complete Beginner</option>
-                <option>Tried but lost money on tips/signals</option>
-                <option>Some experience, want structure</option>
-                <option>Intermediate trader</option>
-              </select>
-            </div>
-            <button type="submit" class="form-submit">
-              Reserve My Free 2-Day Workshop Seat
-              <i class="fa-solid fa-arrow-right" style="margin-left: 6px"></i>
-            </button>
-          </form>
-          <p class="form-disclaimer">
-            By registering, you agree to be contacted by our team. Investments
-            in securities market are subject to market risks.
-          </p>
+        <!-- HERO RIGHT COLUMN -->
+        <div class="hero-right-column">
+          <!-- HERO FORM -->
+          <div class="hero-form-card" id="hero-form">
+            <div class="form-title">Reserve Your Free 2-Day Workshop Seat</div>
+          
+            <form action="mail.php" method="POST" class="lead-form">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+              <div class="form-group">
+                <label>Your Background</label>
+                <select name="background" required>
+                  <option value="" disabled selected>Select your background</option>
+                  <option>Student / College</option>
+                  <option>Working Professional / Job</option>
+                  <option>Business Owner</option>
+                  <option>Freelancer</option>
+                  <option>Already trading (losing money)</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Trading Experience</label>
+                <select name="experience">
+                  <option>Complete Beginner</option>
+                  <option>Tried but lost money on tips/signals</option>
+                  <option>Some experience, want structure</option>
+                  <option>Intermediate trader</option>
+                </select>
+              </div>
+              <button type="submit" class="form-submit">
+                Reserve My Free 2-Day Workshop Seat
+                <i class="fa-solid fa-arrow-right" style="margin-left: 6px"></i>
+              </button>
+            </form>
+            <p class="form-disclaimer">
+              By registering, you agree to be contacted by our team. Investments
+              in securities market are subject to market risks.
+            </p>
+          </div>
+
+          <!-- HERO INFO CARD -->
+          <div class="hero-info-card">
+            <h3 class="info-card-title">Offline Trading Institute in Salt Lake, Kolkata</h3>
+            <p class="info-card-sub">Practical Stock Market Education for Real-World Trading</p>
+          </div>
         </div>
       </div>
     </section>
