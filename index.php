@@ -328,6 +328,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .hero h1 em {
         color: var(--gold-light);
         font-style: normal;
+        font-size: 0.75em;
+        display: block;
+        margin-top: 12px;
+        line-height: 1.2;
       }
       .hero-subhead {
         font-size: 18px;
@@ -2437,7 +2441,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
       /* Adjust existing clamp values for typography */
       .hero h1 {
-        font-size: clamp(28px, 6vw, 48px);
+        font-size: clamp(22px, 6vw, 48px);
       }
       .section-title {
         font-size: clamp(22px, 5vw, 36px);
@@ -2946,7 +2950,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             Offline Trading Institute · Salt Lake, Kolkata
           </div>
           <p class="hero-eyebrow">Stock Market Education · Kolkata</p>
-          <h1>Options Trading Course in Kolkata — <em>Offline &amp; Mentor-Led</em></h1>
+          <h1><span style="white-space: nowrap;">Options Trading Course</span><br>in Kolkata<br><em>Offline Trading Classes &amp;<br>Mentor-Led Training</em></h1>
           <p class="hero-subhead">
             Learn price action, options strategies, risk management and trading discipline through structured offline classroom training at TradePulse, Sector V, Kolkata.
           </p>
